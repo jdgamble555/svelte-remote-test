@@ -1,3 +1,9 @@
+# REPOS
+- [StackBlitz](https://stackblitz.com/github/jdgamble555/svelte-remote-test)
+- [SvelteLab](https://sveltelab.dev/github.com/jdgamble555/svelte-remote-test)
+- [CodeSandbox](https://codesandbox.io/p/github/jdgamble555/svelte-remote-test)
+
+
 # sv
 
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
